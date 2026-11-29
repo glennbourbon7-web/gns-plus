@@ -23,3 +23,4 @@ This log is mirrored in `SUBSCRIBERS` in `index.html`, which the site uses for e
 | Harvster | 2026-11-16 | 2026-11-30 | Glenn Bourbon | GNS+ Free |
 | CountryBumpkin | 2026-11-16 | 2026-11-30 | Grace Langley | GNS+ Free |
 | Orbitsolar | 2026-11-19 | 2026-12-03 | Peyton Manning | GNS+ Free |
+| Lindleyjoshua | 2026-11-29 | 2026-12-13 | Joseph Reyes-McCollum | GNS+ Free |
